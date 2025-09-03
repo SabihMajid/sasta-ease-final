@@ -92,9 +92,6 @@ importers:
       '@radix-ui/react-tooltip':
         specifier: ^1.2.7
         version: 1.2.7(@types/react-dom@18.3.7(@types/react@18.3.23))(@types/react@18.3.23)(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
-      '@rollup/rollup-win32-x64-msvc':
-        specifier: ^4.46.2
-        version: 4.46.2
       '@supabase/supabase-js':
         specifier: ^2.54.0
         version: 2.54.0
@@ -3716,7 +3713,8 @@ snapshots:
   '@rollup/rollup-win32-ia32-msvc@4.46.2':
     optional: true
 
-  '@rollup/rollup-win32-x64-msvc@4.46.2': {}
+  '@rollup/rollup-win32-x64-msvc@4.46.2':
+    optional: true
 
   '@supabase/auth-js@2.71.1':
     dependencies:
